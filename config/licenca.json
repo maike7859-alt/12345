@@ -1,0 +1,17 @@
+{
+  "codigo": "MSP-GZHP8-SHHJD-SHURB",
+  "tipo": "pro",
+  "nome": "PRO",
+  "dataAtivacao": "2026-03-12T00:05:10.042Z",
+  "dataExpiracao": "2027-03-12T00:05:10.042Z",
+  "ativa": true,
+  "diasValidade": 365,
+  "modulos": [
+    "faturas",
+    "pagamentos",
+    "notas-credito",
+    "fornecedores",
+    "relatorios",
+    "banco-horas"
+  ]
+}

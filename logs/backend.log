@@ -1,0 +1,25 @@
+✅ Licenca carregada: pro
+[CONFIG] Verificando arquivo de configuração: I:\GESTAHORAS FATURAS V3.1\GESTAHORAS FATURAS V3.1\config\database.json
+[CONFIG] Arquivo existe: true
+[CONFIG] Configuração carregada do arquivo: {
+  host: 'localhost',
+  port: 5432,
+  database: 'benny',
+  user: 'postgres',
+  password: 'a'
+}
+✅ Configuracao do PostgreSQL carregada
+✅ Base de dados inicializada
+🔍 Constraint encontrada: banco_horas_funcionario_id_fkey = FOREIGN KEY (funcionario_id) REFERENCES funcionarios(id) ON DELETE CASCADE
+🔍 Constraint encontrada: banco_horas_funcionario_nome_not_null = NOT NULL funcionario_nome
+🔍 Constraint encontrada: banco_horas_horas_check = CHECK (((horas >= 0) AND (horas <= 100)))
+🔍 Constraint encontrada: banco_horas_horas_not_null = NOT NULL horas
+🔍 Constraint encontrada: banco_horas_id_not_null = NOT NULL id
+🔍 Constraint encontrada: banco_horas_minutos_check = CHECK (((minutos >= 0) AND (minutos <= 59)))
+🔍 Constraint encontrada: banco_horas_minutos_not_null = NOT NULL minutos
+🔍 Constraint encontrada: banco_horas_pkey = PRIMARY KEY (id)
+🔍 Constraint encontrada: banco_horas_tipo_check = CHECK (((tipo)::text = ANY ((ARRAY['entrada'::character varying, 'saida'::character varying])::text[])))
+🔍 Constraint encontrada: banco_horas_tipo_not_null = NOT NULL tipo
+🔍 Constraint encontrada: banco_horas_total_minutos_not_null = NOT NULL total_minutos
+🚀 Servidor rodando na porta 3001
+📊 Health check: http://localhost:3001/api/health
